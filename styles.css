@@ -161,6 +161,16 @@ section { padding: 4.5rem 6vw; }
     radial-gradient(circle at 30% 30%, #ffe08a 0, transparent 36%),
     linear-gradient(160deg, #1a1460, #4a2ea0);
 }
+.v-nusantara {
+  background-color: #0b132b;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    radial-gradient(circle at 78% 30%, rgba(56, 189, 248, 0.55) 0, transparent 38%),
+    linear-gradient(150deg, #0b132b, #0f172a 60%, #1e3a8a);
+  background-size: 28px 28px, 28px 28px, auto, auto;
+}
+
 .about {
   display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem;
   border-top: 1px solid var(--line);

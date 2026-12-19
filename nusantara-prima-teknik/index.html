@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B132B">
+<meta name="description" content="Demo portofolio website company profile B2B untuk perusahaan teknik dan kontraktor industri: katalog layanan, proyek, proses kerja, FAQ, dan formulir permintaan penawaran.">
+<meta name="robots" content="noindex">
+<title>Nusantara Prima Teknik — Company Profile Teknik &amp; Kontraktor Industri (Demo)</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten</a>
+
+<header class="nav">
+ <div class="container nav-in">
+  <a class="brand" href="#beranda" aria-label="Nusantara Prima Teknik — ke beranda">
+   <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#2563EB"/><path d="M12 31V11h5.4l7.2 9.4V11H30v20h-5.4l-7.2-9.4V31z" fill="#fff"/><rect x="12" y="33" width="18" height="2.5" rx="1" fill="#38BDF8"/></svg>
+   <span><span class="nm">Nusantara Prima Teknik</span><span class="sub">Engineering · Procurement · Facility</span></span>
+  </a>
+  <nav aria-label="Navigasi utama">
+   <ul class="menu" id="menu">
+    <li><a href="#layanan">Layanan</a></li>
+    <li><a href="#katalog">Katalog</a></li>
+    <li><a href="#proyek">Proyek</a></li>
+    <li><a href="#proses">Proses Kerja</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li class="m-cta"><a class="btn btn-primary" href="#penawaran">Minta Penawaran</a></li>
+   </ul>
+  </nav>
+  <a class="btn btn-ghost-dark btn-sm nav-cta" href="#penawaran">Minta Penawaran <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu"><span></span></button>
+ </div>
+</header>
+
+<main id="konten">
+ <!-- HERO -->
+ <section class="hero" id="beranda" aria-labelledby="hero-title">
+  <div class="container hero-in">
+   <div>
+    <p class="badge"><i aria-hidden="true"></i>Mitra Teknik untuk Perusahaan</p>
+    <h1 id="hero-title">Infrastruktur industri yang <span>presisi</span>, tepat waktu.</h1>
+    <p class="lead">Konstruksi industri, pengadaan alat teknik, dan manajemen fasilitas untuk pabrik dan korporasi. Satu mitra, dari spesifikasi teknis hingga serah terima.</p>
+    <div class="hero-btns">
+     <a class="btn btn-primary" href="#penawaran">Minta Penawaran <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+     <a class="btn btn-ghost-dark" href="assets/company-profile-nusantara-prima-teknik.pdf" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Unduh Company Profile</a>
+    </div>
+    <div class="metrics">
+     <div class="metric"><b>120+</b><span>Proyek industri selesai</span></div>
+     <div class="metric"><b>ISO 9001:2015</b><span>Standar manajemen mutu</span></div>
+     <div class="metric"><b>&lt; 24 Jam</b><span>Respon penawaran</span></div>
+    </div>
+    <p class="demo-note">* Angka dan data pada halaman ini adalah contoh untuk demo portofolio.</p>
+   </div>
+
+   <div class="dash" aria-label="Ringkasan proyek dan katalog layanan (data contoh)">
+    <div class="dash-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><b>Ringkasan Proyek &amp; Katalog Layanan</b><div class="dash-tag"><i aria-hidden="true"></i>Data contoh</div></div>
+    <div class="dash-b">
+     <div class="tabs" role="tablist" aria-label="Tampilan dashboard">
+      <button role="tab" type="button" id="tab-katalog" aria-controls="panel-katalog" aria-selected="true">Katalog Layanan</button>
+      <button role="tab" type="button" id="tab-progres" aria-controls="panel-progres" aria-selected="false" tabindex="-1">Progres Proyek</button>
+     </div>
+     <div role="tabpanel" id="panel-katalog" aria-labelledby="tab-katalog">
+      <div class="dash-ttl"><b>Katalog Layanan B2B</b><span>Spesifikasi ringkas</span></div>
+      <table class="dtable">
+       <thead><tr><th scope="col">Kode</th><th scope="col">Layanan</th><th scope="col" class="col-scope">Cakupan</th><th scope="col" class="r">Status</th></tr></thead>
+       <tbody>
+        <tr><td class="k">LYN-01</td><td>Konstruksi Industri</td><td class="col-scope">Pabrik &amp; gudang</td><td class="r"><span class="st st-ok">Tersedia</span></td></tr>
+        <tr><td class="k">LYN-05</td><td>Pengadaan Alat Teknik</td><td class="col-scope">Mesin &amp; suku cadang</td><td class="r"><span class="st st-ok">Tersedia</span></td></tr>
+        <tr><td class="k">LYN-07</td><td>Manajemen Fasilitas</td><td class="col-scope">Gedung &amp; utilitas</td><td class="r"><span class="st st-pr">Kontrak tahunan</span></td></tr>
+        <tr><td class="k">LYN-03</td><td>Mekanikal &amp; Elektrikal</td><td class="col-scope">Listrik &amp; tata udara</td><td class="r"><span class="st st-ok">Tersedia</span></td></tr>
+       </tbody>
+      </table>
+      <div class="bars">
+       <div class="chart">
+        <div class="h">Progres proyek berjalan <span>Tahap</span></div>
+        <div class="bl" aria-hidden="true"><i style="height:38%"></i><i style="height:55%"></i><i style="height:47%"></i><i style="height:70%"></i><i class="hi" style="height:88%"></i><i style="height:62%"></i></div>
+        <div class="xl" aria-hidden="true"><span>Survei</span><span>Desain</span><span>Pengadaan</span><span>Konstruksi</span><span>Uji</span><span>Serah</span></div>
+        <p class="sr">Tahap proyek contoh: survei, desain, pengadaan, konstruksi, uji, dan serah terima.</p>
+       </div>
+       <div class="kpi">
+        <div class="kc"><span>Ketepatan jadwal</span><b>96%</b><div class="bar"><i style="width:96%"></i></div></div>
+        <div class="kc"><span>Teknisi tersertifikasi</span><b>48 orang</b><div class="bar"><i style="width:72%;background:#38BDF8"></i></div></div>
+       </div>
+      </div>
+     </div>
+     <div role="tabpanel" id="panel-progres" aria-labelledby="tab-progres" hidden>
+      <div class="dash-ttl"><b>Proyek Berjalan</b><span>Contoh status</span></div>
+      <ul class="prog-list">
+       <li><b>PRJ-01 · Gudang Logistik Struktur Baja</b><span class="pc">72%</span><div class="bar"><i style="width:72%"></i></div><small>Tahap konstruksi · sesuai jadwal</small></li>
+       <li><b>PRJ-02 · Retrofit Kelistrikan Pabrik</b><span class="pc">88%</span><div class="bar"><i style="width:88%;background:#38BDF8"></i></div><small>Tahap uji fungsi · sesuai jadwal</small></li>
+       <li><b>PRJ-03 · Pengadaan Mesin Pengemasan</b><span class="pc">45%</span><div class="bar"><i style="width:45%"></i></div><small>Tahap pengadaan · menunggu pengiriman</small></li>
+       <li><b>PRJ-04 · Fasilitas Gedung Perkantoran</b><span class="pc">60%</span><div class="bar"><i style="width:60%"></i></div><small>Kontrak tahunan · inspeksi triwulan</small></li>
+      </ul>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- ABOUT STRIP -->
+ <section class="about" id="layanan" aria-label="Keunggulan layanan">
+  <div class="container about-in">
+   <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l6-4v4l6-4v16"/><path d="M15 9h6v12"/><path d="M3 21h18"/></svg></span><span><b>Konstruksi Industri</b><span>Pabrik, gudang, dan struktur baja</span></span></div>
+   <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>MEP &amp; Kelistrikan</b><span>Listrik, mekanikal, dan tata udara</span></span></div>
+   <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span><b>Pengadaan Alat Teknik</b><span>Mesin, suku cadang, dan peralatan K3</span></span></div>
+   <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></span><span><b>Pemeliharaan Fasilitas</b><span>Perawatan gedung dan utilitas</span></span></div>
+  </div>
+ </section>
+
+ <!-- KATALOG -->
+ <section class="section" id="katalog" aria-labelledby="katalog-title">
+  <div class="container">
+   <div class="sec-head">
+    <div><span class="eyebrow">Katalog Layanan</span><h2 id="katalog-title">Layanan teknik lengkap untuk kebutuhan industri Anda</h2></div>
+    <p>Pilih kategori untuk melihat layanan yang relevan. Setiap layanan memiliki kode, estimasi waktu pengerjaan, cakupan, dan spesifikasi teknis.</p>
+   </div>
+   <div class="filters" role="group" aria-label="Filter kategori layanan">
+   <button class="chip" type="button" data-filter="semua" aria-pressed="true">Semua <span class="n">8</span></button>
+   <button class="chip" type="button" data-filter="konstruksi" aria-pressed="false">Konstruksi &amp; Sipil <span class="n">2</span></button>
+   <button class="chip" type="button" data-filter="mep" aria-pressed="false">MEP &amp; Kelistrikan <span class="n">2</span></button>
+   <button class="chip" type="button" data-filter="pengadaan" aria-pressed="false">Pengadaan Alat <span class="n">2</span></button>
+   <button class="chip" type="button" data-filter="fasilitas" aria-pressed="false">Pemeliharaan Fasilitas <span class="n">2</span></button>
+   </div>
+   <p class="filter-status" id="filter-status" aria-live="polite">Menampilkan <b>8</b> layanan</p>
+   <ul class="cards" id="cards">
+<li class="card" data-cat="konstruksi">
+  <div class="card-top"><span class="code">LYN-01</span><span class="cat-lbl">Konstruksi & Sipil</span></div>
+  <h3>Pembangunan Pabrik & Gudang</h3>
+  <p class="desc">Konstruksi bangunan industri dari pekerjaan tanah, fondasi, hingga finishing sesuai kebutuhan operasional.</p>
+  <ul class="specs"><li><span>Estimasi waktu</span><b>4–8 bulan</b></li><li><span>Cakupan</span><b>Sipil, struktur, arsitektur</b></li></ul>
+  <button class="btn btn-outline" type="button" data-spec="LYN-01" aria-haspopup="dialog">Lihat Spesifikasi</button>
+</li>
+<li class="card" data-cat="konstruksi">
+  <div class="card-top"><span class="code">LYN-02</span><span class="cat-lbl">Konstruksi & Sipil</span></div>
+  <h3>Struktur Baja & Beton</h3>
+  <p class="desc">Fabrikasi dan ereksi struktur baja serta pekerjaan beton untuk perluasan pabrik dan bangunan bertingkat.</p>
+  <ul class="specs"><li><span>Estimasi waktu</span><b>2–5 bulan</b></li><li><span>Cakupan</span><b>Fabrikasi, ereksi, beton</b></li></ul>
+  <button class="btn btn-outline" type="button" data-spec="LYN-02" aria-haspopup="dialog">Lihat Spesifikasi</button>
+</li>
+<li class="card" data-cat="mep">
+  <div class="card-top"><span class="code">LYN-03</span><span class="cat-lbl">MEP & Kelistrikan</span></div>
+  <h3>Instalasi Mekanikal & Elektrikal</h3>
+  <p class="desc">Instalasi kelistrikan tegangan rendah dan menengah, panel distribusi, serta sistem mekanikal pendukung produksi.</p>
+  <ul class="specs"><li><span>Estimasi waktu</span><b>6–14 minggu</b></li><li><span>Cakupan</span><b>Listrik TR/TM, panel, mekanikal</b></li></ul>
+  <button class="btn btn-outline" type="button" data-spec="LYN-03" aria-haspopup="dialog">Lihat Spesifikasi</button>
+</li>
+<li class="card" data-cat="mep">
+  <div class="card-top"><span class="code">LYN-04</span><span class="cat-lbl">MEP & Kelistrikan</span></div>
+  <h3>Tata Udara, Plumbing & Utilitas</h3>
+  <p class="desc">Sistem HVAC, ventilasi industri, instalasi air bersih, air limbah, dan udara bertekanan.</p>
+  <ul class="specs"><li><span>Estimasi waktu</span><b>4–10 minggu</b></li><li><span>Cakupan</span><b>HVAC, plumbing, kompresor</b></li></ul>
+  <button class="btn btn-outline" type="button" data-spec="LYN-04" aria-haspopup="dialog">Lihat Spesifikasi</button>
+</li>
+<li class="card" data-cat="pengadaan">
+  <div class="card-top"><span class="code">LYN-05</span><span class="cat-lbl">Pengadaan Alat</span></div>
+  <h3>Pengadaan Mesin & Suku Cadang</h3>
+  <p class="desc">Penyediaan mesin produksi, peralatan bengkel, dan suku cadang sesuai spesifikasi teknis perusahaan.</p>
+  <ul class="specs"><li><span>Estimasi waktu</span><b>2–6 minggu</b></li><li><span>Cakupan</span><b>Mesin, spare part, tools</b></li></ul>
+  <button class="btn btn-outline" type="button" data-spec="LYN-05" aria-haspopup="dialog">Lihat Spesifikasi</button>
+</li>
+<li class="card" data-cat="pengadaan">
+  <div class="card-top"><span class="code">LYN-06</span><span class="cat-lbl">Pengadaan Alat</span></div>
+  <h3>Pengadaan Peralatan K3 & APD</h3>
+  <p class="desc">Penyediaan alat pelindung diri, rambu keselamatan, alat pemadam, dan perlengkapan keselamatan kerja.</p>
+  <ul class="specs"><li><span>Estimasi waktu</span><b>1–3 minggu</b></li><li><span>Cakupan</span><b>APD, APAR, rambu K3</b></li></ul>
+  <button class="btn btn-outline" type="button" data-spec="LYN-06" aria-haspopup="dialog">Lihat Spesifikasi</button>
+</li>
+<li class="card" data-cat="fasilitas">
+  <div class="card-top"><span class="code">LYN-07</span><span class="cat-lbl">Pemeliharaan Fasilitas</span></div>
+  <h3>Manajemen Fasilitas Gedung</h3>
+  <p class="desc">Pengelolaan operasional gedung dan kawasan: kebersihan teknis, utilitas, keamanan sistem, dan pelaporan.</p>
+  <ul class="specs"><li><span>Estimasi waktu</span><b>Kontrak 12 bulan</b></li><li><span>Cakupan</span><b>Gedung, kawasan, utilitas</b></li></ul>
+  <button class="btn btn-outline" type="button" data-spec="LYN-07" aria-haspopup="dialog">Lihat Spesifikasi</button>
+</li>
+<li class="card" data-cat="fasilitas">
+  <div class="card-top"><span class="code">LYN-08</span><span class="cat-lbl">Pemeliharaan Fasilitas</span></div>
+  <h3>Perawatan Preventif Utilitas</h3>
+  <p class="desc">Perawatan berkala genset, panel listrik, pompa, HVAC, dan peralatan utilitas untuk mencegah kerusakan mendadak.</p>
+  <ul class="specs"><li><span>Estimasi waktu</span><b>Bulanan / triwulan</b></li><li><span>Cakupan</span><b>Genset, panel, pompa, HVAC</b></li></ul>
+  <button class="btn btn-outline" type="button" data-spec="LYN-08" aria-haspopup="dialog">Lihat Spesifikasi</button>
+</li>
+   </ul>
+  </div>
+ </section>
+
+ <!-- PROYEK -->
+ <section class="section section-alt" id="proyek" aria-labelledby="proyek-title">
+  <div class="container">
+   <div class="sec-head">
+    <div><span class="eyebrow">Portofolio Proyek</span><h2 id="proyek-title">Proyek pilihan di berbagai bidang industri</h2></div>
+    <p>Contoh studi kasus untuk demo portofolio. Nama lokasi, angka, dan lingkup di bawah bersifat ilustratif.</p>
+   </div>
+   <div class="projects">
+ <article class="project">
+  <div class="art"><svg viewBox="0 0 320 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustrasi isometrik gudang logistik struktur baja">
+<defs><pattern id="pg1" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1E2A4A" stroke-width="1"/></pattern></defs><rect width="320" height="260" fill="url(#pg1)"/>
+<g stroke-linejoin="round">
+<path d="M50 150 L160 95 L270 150 L160 205Z" fill="#1B2A4D" stroke="#38BDF8" stroke-width="1.6"/>
+<path d="M50 150 L160 205 L160 240 L50 185Z" fill="#111C36" stroke="#38BDF8" stroke-width="1.6"/>
+<path d="M160 205 L270 150 L270 185 L160 240Z" fill="#16223F" stroke="#38BDF8" stroke-width="1.6"/>
+<path d="M78 136 L188 191 M106 122 L216 177 M134 108 L244 163" stroke="#2563EB" stroke-width="1.2"/>
+<path d="M72 171 L72 196 M94 182 L94 207 M116 193 L116 218 M138 204 L138 229" stroke="#3B5BA5" stroke-width="1.2"/>
+<path d="M185 212 L235 187 L235 214 L185 239Z" fill="#2563EB" stroke="#7DD3FC" stroke-width="1.2"/>
+</g>
+<g stroke="#7DD3FC" stroke-width="1.4" fill="none"><path d="M262 120V40h-70"/><path d="M202 40v22"/><rect x="196" y="62" width="12" height="9" fill="#2563EB" stroke="#7DD3FC"/></g>
+<text x="20" y="246" font-family="IBM Plex Mono" font-size="10" fill="#7DD3FC">LYN-01 · 12.400 m²</text>
+</svg><span class="tag">PRJ-01 · Contoh demo</span></div>
+  <div class="bd">
+   <div class="pmeta"><span>Konstruksi &amp; Sipil</span><span>·</span><span>Kawasan Industri Contoh, Jawa Barat</span></div>
+   <h3>Gudang Logistik Struktur Baja</h3>
+   <p>Pembangunan gudang distribusi dengan struktur baja bentang lebar, lantai industri, dan area bongkar muat.</p>
+   <div class="pstats"><div><b>12.400 m²</b>Luas bangunan</div><div><b>7 bulan</b>Durasi contoh</div></div>
+  </div>
+ </article>
+ <article class="project">
+  <div class="art"><svg viewBox="0 0 320 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustrasi skema jaringan MEP dan kelistrikan">
+<defs><pattern id="pg2" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1E2A4A" stroke-width="1"/></pattern></defs><rect width="320" height="260" fill="url(#pg2)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 70H120V130H210V60H290" stroke="#38BDF8" stroke-width="3"/>
+<path d="M30 190H90V150H170V210H290" stroke="#2563EB" stroke-width="3"/>
+<path d="M140 30V100" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M240 230V170" stroke="#7DD3FC" stroke-width="2" stroke-dasharray="5 5"/>
+</g>
+<g fill="#0E1830" stroke="#38BDF8" stroke-width="1.6">
+<rect x="104" y="114" width="32" height="32" rx="6"/><rect x="194" y="44" width="32" height="32" rx="6"/><rect x="154" y="194" width="32" height="32" rx="6"/><circle cx="90" cy="150" r="13"/>
+</g>
+<g fill="#7DD3FC" font-family="IBM Plex Mono" font-size="10" text-anchor="middle"><text x="120" y="134">MDP</text><text x="210" y="64">AHU</text><text x="170" y="214">PMP</text></g>
+<g fill="#2563EB"><circle cx="120" cy="70" r="4"/><circle cx="210" cy="130" r="4"/><circle cx="170" cy="150" r="4"/></g>
+<text x="20" y="246" font-family="IBM Plex Mono" font-size="10" fill="#7DD3FC">LYN-03 · SINGLE LINE DIAGRAM</text>
+</svg><span class="tag">PRJ-02 · Contoh demo</span></div>
+  <div class="bd">
+   <div class="pmeta"><span>MEP &amp; Kelistrikan</span><span>·</span><span>Kawasan Industri Contoh, Banten</span></div>
+   <h3>Retrofit Kelistrikan &amp; Tata Udara Pabrik</h3>
+   <p>Penggantian panel distribusi, perbaikan sistem pentanahan, dan peningkatan ventilasi area produksi tanpa menghentikan operasional.</p>
+   <div class="pstats"><div><b>2.500 kVA</b>Kapasitas panel</div><div><b>12 minggu</b>Durasi contoh</div></div>
+  </div>
+ </article>
+ <article class="project">
+  <div class="art"><svg viewBox="0 0 320 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustrasi mesin produksi dan pengadaan alat teknik">
+<defs><pattern id="pg3" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1E2A4A" stroke-width="1"/></pattern></defs><rect width="320" height="260" fill="url(#pg3)"/>
+<g stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round">
+<rect x="50" y="120" width="220" height="80" rx="6" fill="#111C36"/>
+<rect x="70" y="70" width="70" height="50" rx="4" fill="#16223F"/>
+<path d="M160 120V90h60v30" fill="#1B2A4D"/>
+<rect x="40" y="200" width="240" height="12" rx="3" fill="#1B2A4D"/>
+</g>
+<g fill="none" stroke="#7DD3FC" stroke-width="1.6"><circle cx="95" cy="160" r="18"/><circle cx="160" cy="160" r="18"/><circle cx="225" cy="160" r="18"/></g>
+<g fill="#2563EB"><circle cx="95" cy="160" r="6"/><circle cx="160" cy="160" r="6"/><circle cx="225" cy="160" r="6"/></g>
+<path d="M113 160h29M178 160h29" stroke="#2563EB" stroke-width="3"/>
+<rect x="82" y="82" width="46" height="26" rx="3" fill="#0B132B" stroke="#2563EB"/>
+<path d="M88 96h10l5-7 6 12 5-5h8" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+<text x="20" y="246" font-family="IBM Plex Mono" font-size="10" fill="#7DD3FC">LYN-05 · LINE PRODUKSI</text>
+</svg><span class="tag">PRJ-03 · Contoh demo</span></div>
+  <div class="bd">
+   <div class="pmeta"><span>Pengadaan Alat</span><span>·</span><span>Kawasan Industri Contoh, Jawa Timur</span></div>
+   <h3>Pengadaan Mesin Lini Pengemasan</h3>
+   <p>Penyediaan dan instalasi awal mesin pengemasan beserta suku cadang kritis sesuai spesifikasi tim produksi klien.</p>
+   <div class="pstats"><div><b>36 unit</b>Peralatan &amp; mesin</div><div><b>5 minggu</b>Durasi contoh</div></div>
+  </div>
+ </article>
+ <article class="project">
+  <div class="art"><svg viewBox="0 0 320 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustrasi gedung perkantoran dan pemeliharaan fasilitas">
+<defs><pattern id="pg4" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1E2A4A" stroke-width="1"/></pattern></defs><rect width="320" height="260" fill="url(#pg4)"/>
+<g stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round">
+<path d="M80 215V60l80-24v179" fill="#111C36"/>
+<path d="M160 215V80l70 18v117" fill="#16223F"/>
+<path d="M50 215h230" stroke="#7DD3FC"/>
+</g>
+<g fill="#2563EB">
+<rect x="96" y="72" width="16" height="14"/><rect x="124" y="68" width="16" height="14"/>
+<rect x="96" y="100" width="16" height="14"/><rect x="124" y="96" width="16" height="14"/>
+<rect x="96" y="128" width="16" height="14"/><rect x="124" y="124" width="16" height="14"/>
+<rect x="96" y="156" width="16" height="14"/><rect x="124" y="152" width="16" height="14"/>
+<rect x="176" y="104" width="14" height="12"/><rect x="202" y="110" width="14" height="12"/>
+<rect x="176" y="132" width="14" height="12"/><rect x="202" y="138" width="14" height="12"/>
+<rect x="176" y="160" width="14" height="12"/><rect x="202" y="166" width="14" height="12"/>
+</g>
+<rect x="112" y="186" width="20" height="29" fill="#38BDF8"/>
+<g transform="translate(236 52)"><circle r="22" fill="#0E1830" stroke="#38BDF8" stroke-width="1.6"/><path d="M-8 2l5 5 11-12" fill="none" stroke="#7DD3FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="20" y="246" font-family="IBM Plex Mono" font-size="10" fill="#7DD3FC">LYN-07 · FACILITY CARE</text>
+</svg><span class="tag">PRJ-04 · Contoh demo</span></div>
+  <div class="bd">
+   <div class="pmeta"><span>Pemeliharaan Fasilitas</span><span>·</span><span>Gedung Perkantoran Contoh, DKI Jakarta</span></div>
+   <h3>Pengelolaan Fasilitas Gedung Perkantoran</h3>
+   <p>Kontrak tahunan pemeliharaan utilitas gedung, inspeksi genset dan HVAC, serta pelaporan kinerja bulanan.</p>
+   <div class="pstats"><div><b>18 lantai</b>Area layanan</div><div><b>12 bulan</b>Kontrak contoh</div></div>
+  </div>
+ </article>
+   </div>
+  </div>
+ </section>
+
+ <!-- PROSES -->
+ <section class="section process" id="proses" aria-labelledby="proses-title">
+  <div class="container">
+   <div class="sec-head">
+    <div><span class="eyebrow">Alur Kerja &amp; Standar Mutu</span><h2 id="proses-title">Empat tahap kerja yang terukur dan terdokumentasi</h2></div>
+    <p>Setiap tahap memiliki keluaran yang jelas, sehingga klien dapat memantau progres, biaya, dan mutu pekerjaan.</p>
+   </div>
+   <ol class="steps">
+    <li class="step"><div class="no">TAHAP 01</div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></div><h3>Survei &amp; Audit</h3><p>Kunjungan lokasi, pemetaan kebutuhan teknis, dan identifikasi risiko awal bersama tim klien.</p><div class="out">→ Laporan survei &amp; kebutuhan</div></li>
+    <li class="step"><div class="no">TAHAP 02</div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></div><h3>RAB &amp; Jadwal</h3><p>Penyusunan rencana anggaran biaya, metode kerja, dan jadwal pelaksanaan yang disepakati.</p><div class="out">→ RAB, metode &amp; jadwal</div></li>
+    <li class="step"><div class="no">TAHAP 03</div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0-5 5L4 16l4 4 5.5-5.5a4 4 0 0 0 5-5L16 12l-4-4z"/></svg></div><h3>Eksekusi Terukur</h3><p>Pelaksanaan sesuai gambar kerja, pengawasan mutu, penerapan K3, dan laporan progres berkala.</p><div class="out">→ Laporan progres berkala</div></li>
+    <li class="step"><div class="no">TAHAP 04</div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Serah Terima &amp; Garansi</h3><p>Uji fungsi bersama, penyerahan dokumen teknis, berita acara serah terima, dan masa garansi.</p><div class="out">→ BAST &amp; dokumen teknis</div></li>
+   </ol>
+   <div class="standards">
+    <div class="std"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>Sistem Manajemen Mutu</b><span>Prosedur kerja mengacu pada prinsip ISO 9001:2015 (contoh demo).</span></span></div>
+    <div class="std"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M2 16h20v3H2zM10 8V5h4v3"/></svg></span><span><b>Keselamatan &amp; K3</b><span>Identifikasi bahaya, toolbox meeting, APD, dan pengawasan K3 di lokasi.</span></span></div>
+    <div class="std"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M10 13l2 2 3.5-4"/></svg></span><span><b>Dokumentasi Lengkap</b><span>Gambar kerja, hasil uji, laporan progres, dan as-built drawing.</span></span></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- FAQ -->
+ <section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="container faq-wrap">
+   <div class="faq-side split">
+    <span class="eyebrow">FAQ Teknis</span>
+    <h2 id="faq-title">Pertanyaan yang sering diajukan</h2>
+    <p>Belum menemukan jawaban yang dicari? Kirim pertanyaan Anda melalui formulir permintaan penawaran.</p>
+    <a class="btn btn-outline" href="#penawaran">Tanya Tim Kami <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+   </div>
+   <div class="faq">
+   <details open><summary>Apa saja yang perlu disiapkan untuk meminta penawaran?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Cukup kirim gambaran kebutuhan: jenis pekerjaan, lokasi, perkiraan luas atau jumlah peralatan, dan target waktu. Jika ada gambar kerja, BOQ, atau spesifikasi teknis, lampirkan agar estimasi lebih akurat.</p></div></details>
+   <details><summary>Berapa lama penawaran dikirim setelah permintaan masuk?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Pada demo ini, target respon penawaran ditampilkan kurang dari 24 jam kerja. Untuk proyek yang memerlukan survei lokasi, jadwal survei disepakati terlebih dahulu bersama tim teknis.</p></div></details>
+   <details><summary>Apakah survei lokasi dikenakan biaya?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Untuk kebutuhan penawaran di area jangkauan layanan, survei lokasi awal ditampilkan sebagai gratis pada demo ini. Ketentuan sebenarnya mengikuti kebijakan perusahaan.</p></div></details>
+   <details><summary>Bagaimana standar K3 diterapkan di proyek?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Setiap pekerjaan dimulai dengan identifikasi bahaya dan penilaian risiko, dilanjutkan toolbox meeting harian, penggunaan APD sesuai jenis pekerjaan, dan pengawasan oleh petugas K3 di lokasi.</p></div></details>
+   <details><summary>Apakah ada garansi setelah serah terima?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Ya. Lingkup garansi pemeliharaan dicantumkan dalam kontrak dan berita acara serah terima, termasuk daftar dokumen teknis yang diserahkan kepada klien.</p></div></details>
+   <details><summary>Apakah bisa menangani pekerjaan di luar pulau Jawa?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Cakupan wilayah dapat dibicarakan sesuai jenis pekerjaan, kebutuhan mobilisasi, dan jadwal proyek. Sampaikan lokasi pada formulir permintaan penawaran.</p></div></details>
+   </div>
+  </div>
+ </section>
+
+ <!-- RFQ -->
+ <section class="section rfq" id="penawaran" aria-labelledby="rfq-title">
+  <div class="container rfq-in">
+   <div>
+    <span class="eyebrow">Permintaan Penawaran</span>
+    <h2 id="rfq-title">Minta penawaran untuk proyek Anda</h2>
+    <p class="intro">Isi formulir berikut dengan kebutuhan teknis perusahaan Anda. Tim kami akan meninjau dan menyiapkan penawaran yang sesuai.</p>
+    <ul class="rfq-points">
+     <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Respon penawaran ditargetkan &lt; 24 jam kerja</li>
+     <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>RAB dan jadwal disusun setelah survei kebutuhan</li>
+     <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Satu kontak teknis dari awal hingga serah terima</li>
+    </ul>
+   </div>
+   <div class="form" id="form-card">
+    <form id="rfq-form" novalidate>
+     <h3>Formulir Permintaan Penawaran (RFQ)</h3>
+     <p class="fsub">Kolom bertanda <span aria-hidden="true" style="color:#2563EB">*</span> wajib diisi. Formulir demo: data tidak dikirim ke mana pun.</p>
+     <div class="grid2">
+      <div class="field"><label for="f-company">Nama perusahaan <span class="req" aria-hidden="true">*</span></label><input id="f-company" name="company" autocomplete="organization" required aria-describedby="e-company"><p class="err" id="e-company"></p></div>
+      <div class="field"><label for="f-name">Nama PIC <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+      <div class="field"><label for="f-email">Email perusahaan <span class="req" aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email"><p class="err" id="e-email"></p></div>
+      <div class="field"><label for="f-phone">Nomor telepon / WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+      <div class="field"><label for="f-service">Layanan yang dibutuhkan <span class="req" aria-hidden="true">*</span></label><select id="f-service" name="service" required aria-describedby="e-service"><option value="">Pilih layanan</option><option value="LYN-01">LYN-01 — Pembangunan Pabrik & Gudang</option><option value="LYN-02">LYN-02 — Struktur Baja & Beton</option><option value="LYN-03">LYN-03 — Instalasi Mekanikal & Elektrikal</option><option value="LYN-04">LYN-04 — Tata Udara, Plumbing & Utilitas</option><option value="LYN-05">LYN-05 — Pengadaan Mesin & Suku Cadang</option><option value="LYN-06">LYN-06 — Pengadaan Peralatan K3 & APD</option><option value="LYN-07">LYN-07 — Manajemen Fasilitas Gedung</option><option value="LYN-08">LYN-08 — Perawatan Preventif Utilitas</option><option value="LAIN">Lainnya / beberapa layanan</option></select><p class="err" id="e-service"></p></div>
+      <div class="field"><label for="f-location">Lokasi proyek</label><input id="f-location" name="location" placeholder="Kota / kawasan industri"></div>
+      <div class="field full"><label for="f-detail">Ringkasan kebutuhan <span class="req" aria-hidden="true">*</span></label><textarea id="f-detail" name="detail" required aria-describedby="e-detail" placeholder="Contoh: pembangunan gudang 5.000 m², target mulai kuartal depan."></textarea><p class="err" id="e-detail"></p></div>
+      <label class="check"><input type="checkbox" id="f-agree" name="agree" required aria-describedby="e-agree"><span>Saya memahami bahwa ini formulir demo dan data tidak dikirim atau disimpan.</span></label>
+      <p class="err full" id="e-agree" style="grid-column:1/-1"></p>
+      <p class="form-msg" id="form-msg" role="alert"></p>
+      <div class="actions"><button class="btn btn-primary" type="submit">Kirim Permintaan <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button><small>Demo portofolio · tanpa pengiriman data</small></div>
+     </div>
+    </form>
+    <div class="success" id="rfq-success" hidden tabindex="-1" role="status">
+     <span class="ok-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+     <h3>Permintaan penawaran tercatat</h3>
+     <p>Terima kasih. Ini simulasi demo, sehingga data tidak dikirim ke server mana pun.</p>
+     <dl id="rfq-summary"></dl>
+     <button class="btn btn-outline" type="button" id="rfq-reset">Buat Permintaan Baru</button>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<!-- DIALOG SPESIFIKASI -->
+<dialog id="spec-dialog" aria-labelledby="dlg-title" closedby="any">
+ <div class="dlg">
+  <div class="dlg-h">
+   <div><span class="code" id="dlg-code">LYN-01</span><h2 id="dlg-title">Pembangunan Pabrik &amp; Gudang</h2><span class="cat-lbl" id="dlg-cat">Konstruksi &amp; Sipil</span></div>
+   <button class="dlg-x" type="button" id="dlg-close" aria-label="Tutup detail layanan"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="dlg-b">
+   <p id="dlg-desc"></p>
+   <div class="dlg-grid" id="dlg-specs"></div>
+   <div class="dlg-cols">
+    <div><h3>Lingkup pekerjaan</h3><ul id="dlg-inc"></ul></div>
+    <div><h3>Dokumen &amp; hasil</h3><ul id="dlg-out"></ul></div>
+   </div>
+  </div>
+  <div class="dlg-f">
+   <button class="btn btn-outline" type="button" id="dlg-cancel">Tutup</button>
+   <button class="btn btn-primary" type="button" id="dlg-rfq">Minta Penawaran Layanan Ini <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+  </div>
+ </div>
+</dialog>
+
+<footer class="footer">
+ <div class="container foot-in">
+  <div>
+   <a class="brand" href="#beranda"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#2563EB"/><path d="M12 31V11h5.4l7.2 9.4V11H30v20h-5.4l-7.2-9.4V31z" fill="#fff"/><rect x="12" y="33" width="18" height="2.5" rx="1" fill="#38BDF8"/></svg><span><span class="nm">Nusantara Prima Teknik</span><span class="sub">Engineering · Procurement · Facility</span></span></a>
+   <p class="fd">Mitra teknik untuk konstruksi industri, pengadaan alat teknik, dan manajemen fasilitas perusahaan. Nama perusahaan dan seluruh data pada situs ini bersifat fiktif.</p>
+   <span class="demo-badge">Demo Portofolio · Perusahaan Fiktif</span>
+  </div>
+  <div><h3>Navigasi</h3><ul><li><a href="#layanan">Layanan</a></li><li><a href="#katalog">Katalog</a></li><li><a href="#proyek">Proyek</a></li><li><a href="#proses">Proses Kerja</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+  <div><h3>Layanan</h3><ul><li><span>Konstruksi &amp; Sipil</span></li><li><span>MEP &amp; Kelistrikan</span></li><li><span>Pengadaan Alat</span></li><li><span>Pemeliharaan Fasilitas</span></li></ul></div>
+  <div><h3>Dokumen</h3><ul><li><a href="assets/company-profile-nusantara-prima-teknik.pdf" download>Unduh Company Profile (PDF)</a></li><li><a href="#penawaran">Formulir Permintaan Penawaran</a></li></ul></div>
+ </div>
+ <div class="container foot-b">
+  <span><strong>Website Demo Portofolio — Dibuat oleh Yeyen Muhidin</strong></span>
+  <span>© 2026 · Konten, angka, dan nama perusahaan adalah contoh.</span>
+ </div>
+</footer>
+</body>
+</html>
