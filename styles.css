@@ -128,7 +128,8 @@ section { padding: 4.5rem 6vw; }
   box-shadow: var(--shadow);
 }
 .card-visual {
-  height: 12.5rem;
+  height: auto;
+  aspect-ratio: 16 / 10;
   position: relative;
   overflow: hidden;
 }
@@ -216,4 +217,26 @@ footer.site a { color: var(--ink); }
   header.site nav ul { display: flex; flex-direction: column; gap: 0.8rem; }
   header.site nav .btn { display: inline-flex; margin-top: 0.4rem; }
   header.site > .btn { display: none; }
+}
+
+.card-visual .thumb {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: top center;
+  transition: transform 0.45s ease;
+}
+.card-visual::after {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 4.2rem;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0));
+  pointer-events: none;
+}
+.card-visual span.tag {
+  z-index: 1;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
+}
+.card:hover .card-visual .thumb, .card:focus .card-visual .thumb, .card:focus-visible .card-visual .thumb {
+  transform: scale(1.03);
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-visual .thumb { transition: none; }
+  .card:hover .card-visual .thumb, .card:focus .card-visual .thumb { transform: none; }
 }
