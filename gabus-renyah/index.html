@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabus Renyah — Camilan Rumahan dari Pati (Demo Website Interaktif)</title>
+<meta name="description" content="Contoh desain website UMKM camilan Gabus Renyah dari Pati: kue telur gabus, basreng pedas daun jeruk, makaroni pedas, keripik singkong, dan kacang bawang, dengan 10 efek interaktif.">
+<meta name="theme-color" content="#143D2C">
+<link rel="canonical" href="https://yeyenmuhidin.github.io/Portofolio/gabus-renyah/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gabus Renyah — Camilan Rumahan dari Pati">
+<meta property="og:description" content="Demo website UMKM camilan dengan 10 efek interaktif: magnetic button, spotlight, tilt card, dan lainnya.">
+<meta property="og:image" content="https://yeyenmuhidin.github.io/Portofolio/gabus-renyah/assets/og-image.jpg">
+<meta property="og:url" content="https://yeyenmuhidin.github.io/Portofolio/gabus-renyah/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/banner-960.webp" as="image" type="image/webp" imagesrcset="assets/banner-640.webp 640w, assets/banner-960.webp 960w, assets/banner-1280.webp 1280w" imagesizes="(max-width: 860px) 92vw, 52vw">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header class="site-header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#beranda" aria-label="GR Gabus Renyah, ke atas">
+      <span class="brand-mark" aria-hidden="true">GR</span>
+      <span class="brand-text">Gabus <em>Renyah</em></span>
+    </a>
+    <nav class="nav-desktop" aria-label="Menu utama">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="#beranda">Beranda</a></li>
+        <li class="has-dropdown">
+          <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="submenu-produk" id="produk-toggle">
+            Produk
+            <svg class="chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="dropdown" id="submenu-produk">
+            <li><a href="#telur-gabus">Kue Telur Gabus <span>100 gr</span></a></li>
+            <li><a href="#basreng">Basreng Pedas Daun Jeruk <span>100 gr</span></a></li>
+            <li><a href="#makaroni">Makaroni Pedas Gurih <span>100 gr</span></a></li>
+            <li><a href="#keripik-singkong">Keripik Singkong Pedas Manis <span>150 gr</span></a></li>
+            <li><a href="#kacang-bawang">Kacang Bawang <span>200 gr</span></a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="#cerita">Cerita</a></li>
+        <li><a class="nav-link" href="#cara-pesan">Cara Pesan</a></li>
+        <li><a class="nav-link" href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-small header-cta" href="#pesan">Pesan</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-mobile" id="menu-toggle">
+      <span class="menu-bars" aria-hidden="true"><span></span><span></span></span>
+      <span class="menu-label">Menu</span>
+    </button>
+  </div>
+  <nav class="menu-mobile" id="menu-mobile" aria-label="Menu HP" hidden>
+    <ul>
+      <li><a href="#beranda">Beranda</a></li>
+      <li>
+        <details class="mobile-produk">
+          <summary>Produk <svg class="chev" width="14" height="14" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <ul>
+            <li><a href="#telur-gabus">Kue Telur Gabus</a></li>
+            <li><a href="#basreng">Basreng Pedas Daun Jeruk</a></li>
+            <li><a href="#makaroni">Makaroni Pedas Gurih</a></li>
+            <li><a href="#keripik-singkong">Keripik Singkong Pedas Manis</a></li>
+            <li><a href="#kacang-bawang">Kacang Bawang</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a href="#cerita">Cerita</a></li>
+      <li><a href="#cara-pesan">Cara Pesan</a></li>
+      <li><a href="#testimoni">Testimoni</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a class="btn btn-primary" href="#pesan">Pesan camilan</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="konten">
+  <!-- HERO -->
+  <section class="hero" id="beranda" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Dapur rumahan · Pati, Jawa Tengah</p>
+        <h1 id="hero-title" class="reveal">Telur gabus yang <span class="underline-word">renyah</span> sejak gigitan pertama.</h1>
+        <p class="lead reveal">Digoreng bertahap di dapur rumah, tanpa pengawet. Selain kue telur gabus, ada basreng pedas daun jeruk, makaroni pedas, keripik singkong, dan kacang bawang untuk toples di rumah atau oleh-oleh.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary magnetic" href="#pesan" data-demo-order>
+            <span class="magnetic-inner">Pesan sekarang</span>
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#produk">Lihat 5 camilan</a>
+        </div>
+        <dl class="hero-facts reveal">
+          <div><dt>5</dt><dd>jenis camilan</dd></div>
+          <div><dt>100 gr</dt><dd>kemasan telur gabus</dd></div>
+          <div><dt>Pati</dt><dd>dibuat di dapur rumah</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-media reveal tilt" data-tilt>
+        <img src="assets/banner-960.webp" srcset="assets/banner-640.webp 640w, assets/banner-960.webp 960w, assets/banner-1280.webp 1280w" sizes="(max-width: 860px) 92vw, 52vw" width="1280" height="720" alt="Kemasan Gabus Renyah warna hijau tua dengan mangkuk kue telur gabus" fetchpriority="high" decoding="async">
+        <figcaption class="hero-tag"><span>Kue Telur Gabus Original</span><strong>Netto 100 gr</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PRODUK -->
+  <section class="section produk" id="produk" aria-labelledby="produk-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Produk</p>
+        <h2 id="produk-title">Lima camilan dari satu dapur</h2>
+        <p class="section-note">Harga di bawah hanya contoh untuk demo. Arahkan kursor ke kartu untuk melihat efek cahaya dan kemiringan.</p>
+      </div>
+
+      <div class="produk-grid">
+        <article class="card card-feature spotlight tilt reveal" id="telur-gabus" data-tilt>
+          <div class="card-media">
+            <img src="assets/telur-gabus-800.webp" srcset="assets/telur-gabus-480.webp 480w, assets/telur-gabus-800.webp 800w" sizes="(max-width: 700px) 88vw, 40vw" width="800" height="800" alt="Label Kue Telur Gabus Gabus Renyah, gurih dan renyah, tanpa pengawet" loading="lazy" decoding="async">
+          <p class="media-note">Gurih, renyah, tanpa pengawet<span>Digoreng bertahap di dapur rumah di Pati</span></p>
+          </div>
+          <div class="card-body">
+            <p class="card-kicker">Andalan dapur</p>
+            <h3>Kue Telur Gabus</h3>
+            <p>Adonan telur dan keju yang digoreng pelan sampai kering, renyah dan gurih. Cocok untuk camilan sore atau isi toples tamu.</p>
+            <p class="card-meta"><span>Netto 100 gr</span><span class="price">Rp15.000 <small>(contoh)</small></span></p>
+            <a class="text-link" href="#pesan" data-demo-order>Pesan telur gabus</a>
+          </div>
+        </article>
+
+        <article class="card spotlight tilt reveal" id="basreng" data-tilt>
+          <div class="card-media">
+            <img src="assets/basreng-480.webp" srcset="assets/basreng-480.webp 480w, assets/basreng-800.webp 800w" sizes="(max-width: 700px) 88vw, 30vw" width="480" height="480" alt="Label Basreng, bakso goreng pedas daun jeruk, netto 100 gram" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>Basreng Pedas Daun Jeruk</h3>
+            <p>Irisan bakso digoreng kering, ditaburi cabai dan daun jeruk goreng.</p>
+            <p class="card-meta"><span>100 gr</span><span class="price">Rp12.000 <small>(contoh)</small></span></p>
+            <a class="text-link" href="#pesan" data-demo-order>Pesan basreng</a>
+          </div>
+        </article>
+
+        <article class="card spotlight tilt reveal" id="makaroni" data-tilt>
+          <div class="card-media">
+            <img src="assets/makaroni-480.webp" srcset="assets/makaroni-480.webp 480w, assets/makaroni-800.webp 800w" sizes="(max-width: 700px) 88vw, 30vw" width="480" height="480" alt="Label Makaroni Pedas Gurih dengan pilihan level pedas 1 sampai 5, netto 100 gram" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>Makaroni Pedas Gurih</h3>
+            <p>Makaroni kriuk dengan bumbu pedas. Level pedas bisa dipilih dari 1 sampai 5.</p>
+            <p class="card-meta"><span>100 gr</span><span class="price">Rp10.000 <small>(contoh)</small></span></p>
+            <a class="text-link" href="#pesan" data-demo-order>Pesan makaroni</a>
+          </div>
+        </article>
+
+        <article class="card card-wide spotlight tilt reveal" id="keripik-singkong" data-tilt>
+          <div class="card-media">
+            <img src="assets/keripik-singkong-480.webp" srcset="assets/keripik-singkong-480.webp 480w, assets/keripik-singkong-800.webp 800w" sizes="(max-width: 700px) 88vw, 26vw" width="480" height="480" alt="Label Keripik Singkong Pedas Manis, asli Pati, netto 150 gram" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <p class="card-kicker">Dari singkong sekitar Pati</p>
+            <h3>Keripik Singkong Pedas Manis</h3>
+            <p>Irisan singkong tipis digoreng renyah, lalu dibalut bumbu pedas manis. Rasanya pas untuk teman minum teh.</p>
+            <p class="card-meta"><span>Netto 150 gr</span><span class="price">Rp12.000 <small>(contoh)</small></span></p>
+            <a class="text-link" href="#pesan" data-demo-order>Pesan keripik singkong</a>
+          </div>
+        </article>
+
+        <article class="card spotlight tilt reveal" id="kacang-bawang" data-tilt>
+          <div class="card-media">
+            <img src="assets/kacang-bawang-480.webp" srcset="assets/kacang-bawang-480.webp 480w, assets/kacang-bawang-800.webp 800w" sizes="(max-width: 700px) 88vw, 30vw" width="480" height="480" alt="Label Kacang Bawang gurih renyah, cocok untuk Lebaran dan oleh-oleh, netto 200 gram" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>Kacang Bawang</h3>
+            <p>Kacang tanah goreng dengan bawang putih, gurih dan renyah. Sering dipesan untuk Lebaran dan oleh-oleh.</p>
+            <p class="card-meta"><span>Netto 200 gr</span><span class="price">Rp25.000 <small>(contoh)</small></span></p>
+            <a class="text-link" href="#pesan" data-demo-order>Pesan kacang bawang</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERITA -->
+  <section class="section cerita" id="cerita" aria-labelledby="cerita-title">
+    <div class="wrap cerita-grid">
+      <div class="cerita-copy reveal">
+        <p class="eyebrow eyebrow-light">Cerita kami</p>
+        <h2 id="cerita-title">Dimulai dari satu wajan di dapur rumah di Pati.</h2>
+        <p>Gabus Renyah berawal dari kue telur gabus yang dibuat untuk keluarga saat hari raya. Tetangga mulai ikut memesan, lalu resepnya dijaga tetap sama: digoreng bertahap dengan api kecil supaya renyah sampai ke tengah, dan dikemas setelah benar-benar dingin.</p>
+        <p>Sekarang dapur kecil ini juga membuat basreng, makaroni pedas, keripik singkong, dan kacang bawang. Semuanya tanpa pengawet, jadi paling enak dinikmati dalam beberapa minggu setelah digoreng.</p>
+      </div>
+      <ol class="cerita-steps reveal">
+        <li><span class="num">01</span><div><h3>Bahan dipilih pagi hari</h3><p>Telur, singkong, dan kacang dibeli dari pasar sekitar.</p></div></li>
+        <li><span class="num">02</span><div><h3>Digoreng bertahap</h3><p>Api kecil, sedikit demi sedikit, supaya tidak gosong di luar.</p></div></li>
+        <li><span class="num">03</span><div><h3>Didinginkan lalu dikemas</h3><p>Baru dimasukkan ke kemasan setelah uapnya hilang, agar tetap renyah.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CARA PESAN -->
+  <section class="section cara" id="cara-pesan" aria-labelledby="cara-title">
+    <div class="wrap cara-grid">
+      <div class="cara-intro reveal">
+        <p class="eyebrow">Cara pesan</p>
+        <h2 id="cara-title">Tiga langkah, tanpa ribet</h2>
+        <p>Pesanan dibuat setelah dikonfirmasi, jadi camilan yang dikirim selalu yang baru digoreng.</p>
+        <a class="btn btn-primary magnetic" href="#pesan" data-demo-order><span class="magnetic-inner">Mulai pesan</span></a>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><span class="step-no">1</span><h3>Pilih camilan</h3><p>Tentukan jenis dan jumlah bungkus. Untuk makaroni, sebutkan level pedasnya.</p></li>
+        <li class="reveal"><span class="step-no">2</span><h3>Konfirmasi pesanan</h3><p>Kami kabari ketersediaan, total harga contoh, dan perkiraan waktu siap.</p></li>
+        <li class="reveal"><span class="step-no">3</span><h3>Ambil atau kirim</h3><p>Bisa diambil di rumah produksi di Pati, atau dikirim dengan kemasan rapat.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="section testimoni" id="testimoni" aria-labelledby="testi-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Testimoni</p>
+        <h2 id="testi-title">Kata pembeli</h2>
+        <p class="section-note">Kutipan di bawah hanya contoh untuk demo, bukan ulasan pembeli sungguhan.</p>
+      </div>
+      <div class="testi-grid">
+        <figure class="quote quote-big reveal">
+          <blockquote><p>“Telur gabusnya renyah, tidak keras, dan tidak terasa tengik. Toplesnya habis sebelum tamu pulang.”</p></blockquote>
+          <figcaption><span class="avatar" aria-hidden="true">S</span><span><strong>Bu S., Pati</strong><small>Contoh testimoni</small></span></figcaption>
+        </figure>
+        <div class="testi-stack">
+          <figure class="quote reveal">
+            <blockquote><p>“Basreng daun jeruknya pedasnya pas, anak-anak minta lagi.”</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">M</span><span><strong>M. R., Juwana</strong><small>Contoh testimoni</small></span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote><p>“Kacang bawangnya saya bawa sebagai oleh-oleh, kemasannya rapi.”</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">A</span><span><strong>A. N., Kudus</strong><small>Contoh testimoni</small></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div class="faq-intro reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Yang sering ditanyakan</h2>
+        <p>Belum ada jawabannya? Tulis di formulir pesan di bawah.</p>
+      </div>
+      <div class="faq-list reveal">
+        <details open>
+          <summary>Berapa lama camilan tetap renyah?</summary>
+          <p>Jika kemasan tertutup rapat dan disimpan di tempat kering, biasanya renyah selama 3–4 minggu. Karena tanpa pengawet, sebaiknya dihabiskan sebelum itu.</p>
+        </details>
+        <details>
+          <summary>Apakah bisa pesan untuk acara atau hampers?</summary>
+          <p>Bisa. Untuk jumlah banyak seperti Lebaran atau hajatan, pesan beberapa hari sebelumnya supaya sempat digoreng bertahap.</p>
+        </details>
+        <details>
+          <summary>Bisakah memilih tingkat pedas?</summary>
+          <p>Untuk makaroni pedas, level pedas bisa dipilih dari 1 sampai 5. Basreng tersedia dalam satu tingkat pedas daun jeruk.</p>
+        </details>
+        <details>
+          <summary>Apakah bisa dikirim ke luar Pati?</summary>
+          <p>Bisa, dengan kemasan rapat. Ongkos dan lama pengiriman dikonfirmasi saat pemesanan.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- PESAN -->
+  <section class="section pesan" id="pesan" aria-labelledby="pesan-title">
+    <div class="wrap pesan-grid">
+      <div class="pesan-copy reveal">
+        <p class="eyebrow eyebrow-light">Pesan</p>
+        <h2 id="pesan-title">Mau coba telur gabusnya?</h2>
+        <p>Isi formulir di samping, nanti kami hubungi untuk konfirmasi. Halaman ini contoh desain, jadi formulir tidak mengirim data ke mana pun.</p>
+        <ul class="pesan-list">
+          <li>Dibuat setelah dipesan</li>
+          <li>Kemasan 100–200 gr</li>
+          <li>Bisa untuk oleh-oleh</li>
+        </ul>
+      </div>
+      <form class="order-form reveal" id="order-form" novalidate>
+        <div class="field">
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama pemesan">
+        </div>
+        <div class="field">
+          <label for="pilihan">Camilan</label>
+          <select id="pilihan" name="pilihan">
+            <option>Kue Telur Gabus — 100 gr</option>
+            <option>Basreng Pedas Daun Jeruk — 100 gr</option>
+            <option>Makaroni Pedas Gurih — 100 gr</option>
+            <option>Keripik Singkong Pedas Manis — 150 gr</option>
+            <option>Kacang Bawang — 200 gr</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="jumlah">Jumlah bungkus</label>
+          <input id="jumlah" name="jumlah" type="number" min="1" value="1" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="catatan">Catatan <span>(opsional)</span></label>
+          <textarea id="catatan" name="catatan" rows="3" placeholder="Misalnya level pedas makaroni"></textarea>
+        </div>
+        <button class="btn btn-accent magnetic" type="submit"><span class="magnetic-inner">Kirim pesanan</span></button>
+        <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand-text footer-brand">Gabus <em>Renyah</em></p>
+      <p>Camilan rumahan dari Pati, Jawa Tengah.</p>
+    </div>
+    <nav aria-label="Bagian halaman">
+      <ul class="footer-links">
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#cerita">Cerita</a></li>
+        <li><a href="#cara-pesan">Cara pesan</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="footer-effects">
+      <p class="footer-label">10 efek interaktif di halaman ini</p>
+      <p>Magnetic button · Spotlight card · Tilt card · Scroll reveal · Sticky header · Hover effect · Dropdown menu · Custom cursor · Smooth scroll · Back to top</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>Contoh desain / demo — merek Gabus Renyah di halaman ini fiktif dan harga hanya contoh.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Kembali ke atas" hidden>
+  <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden>Demo – tombol pesan tidak aktif</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
