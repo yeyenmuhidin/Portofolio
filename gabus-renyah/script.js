@@ -241,13 +241,24 @@
     var dragging = false, moved = false, pointerId = null;
     var startX = 0, startY = 0, startPos = 0, axis = null;
     var samples = [];
-    var spacing = 200, cardW = 240;
+    var spacing = 200, cardW = 240, stageW = 320;
     var activeIdx = -1, interacted = false;
     var K = 170, C = 24;
 
     function measure() {
-      cardW = allCards[0].offsetWidth || 240;
-      spacing = cardW * (window.innerWidth < 640 ? 0.6 : 0.66);
+      // Cache sizes; animation frames only write transform and opacity.
+      var rect = stage.getBoundingClientRect();
+      var cs = getComputedStyle(allCards[0]);
+      stageW = rect.width || stage.clientWidth;
+      cardW = parseFloat(cs.width) || 240;
+      var cardH = parseFloat(cs.height) || 280;
+      var left = stageW / 2 - cardW / 2;
+      var top = rect.height / 2 - cardH / 2;
+      spacing = cardW * 0.78;
+      allCards.forEach(function (c) {
+        c.style.left = left.toFixed(3) + "px";
+        c.style.top = top.toFixed(3) + "px";
+      });
     }
     function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
     function last() { return cards.length - 1; }
@@ -266,16 +277,16 @@
         card.style.visibility = "";
         var x, t;
         if (flat) {
-          x = o * (cardW + 18);
-          t = "translate(-50%,-50%) translate3d(" + x.toFixed(2) + "px,0,0)";
+          x = o * Math.min(cardW + 16, (stageW + cardW) / 2);
+          t = "translate3d(" + x.toFixed(2) + "px,0,0)";
           card.style.opacity = a < 0.5 ? "1" : "0";
         } else {
           var c = clamp(o, -1.4, 1.4);
-          x = Math.sign(o) * cardW * (0.8 * Math.min(a, 1) + 0.3 * Math.max(0, Math.min(a, 2) - 1) + 0.22 * Math.max(0, a - 2));
+          x = Math.sign(o) * cardW * (0.78 * Math.min(a, 1) + 0.58 * Math.max(0, Math.min(a, 2) - 1) + 0.5 * Math.max(0, a - 2));
           var rot = -c * 34;
           var sc = 1 - 0.2 * Math.min(a, 1) - 0.12 * Math.max(0, Math.min(a, 2) - 1);
           var z = -70 * Math.min(a, 2);
-          t = "translate(-50%,-50%) translate3d(" + x.toFixed(2) + "px,0," + z.toFixed(1) + "px) rotateY(" + rot.toFixed(2) + "deg) scale(" + sc.toFixed(4) + ")";
+          t = "translate3d(" + x.toFixed(2) + "px,0," + z.toFixed(1) + "px) rotateY(" + rot.toFixed(2) + "deg) scale(" + sc.toFixed(4) + ")";
           var op = a <= 1 ? 1 - 0.12 * a : a <= 2 ? 0.88 - 0.5 * (a - 1) : Math.max(0, 0.38 - 0.63 * (a - 2));
           card.style.opacity = op.toFixed(3);
         }
@@ -433,7 +444,7 @@
     });
 
     function buildDots() {
-      dotsWrap.innerHTML = "";
+      dotsWrap.replaceChildren();
       cards.forEach(function (c, i) {
         var b = document.createElement("button");
         b.type = "button";
@@ -464,11 +475,16 @@
       });
     });
 
-    var rt;
-    window.addEventListener("resize", function () {
-      clearTimeout(rt);
-      rt = setTimeout(function () { measure(); render(); }, 120);
-    }, { passive: true });
+    var resizeRaf = 0;
+    function queueMeasure() {
+      if (resizeRaf) return;
+      resizeRaf = requestAnimationFrame(function () { resizeRaf = 0; measure(); render(); });
+    }
+    if ("ResizeObserver" in window) {
+      new ResizeObserver(queueMeasure).observe(stage);
+    } else {
+      window.addEventListener("resize", queueMeasure, { passive: true });
+    }
     reduceMotion.addEventListener("change", function () { render(); });
 
     document.documentElement.classList.add("m3-on");
