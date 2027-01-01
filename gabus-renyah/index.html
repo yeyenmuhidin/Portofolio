@@ -118,6 +118,73 @@
         <p class="section-note">Harga di bawah hanya contoh untuk demo. Arahkan kursor ke kartu untuk melihat efek cahaya dan kemiringan.</p>
       </div>
 
+
+      <!-- CAROUSEL 3D -->
+      <div class="m3 reveal" id="menu-3d">
+        <div class="m3-intro">
+          <p class="m3-kicker">Carousel 3D</p>
+          <h3 class="m3-title" id="m3-title">Geser kartu untuk memilih camilan</h3>
+          <p class="m3-hint">Geser ke samping, ketuk kartu di pinggir, atau pakai tombol panah.</p>
+        </div>
+        <div class="m3-chips" role="group" aria-label="Saring camilan">
+          <button class="m3-chip" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+          <button class="m3-chip" type="button" data-filter="gurih" aria-pressed="false">Gurih</button>
+          <button class="m3-chip" type="button" data-filter="pedas" aria-pressed="false">Pedas</button>
+          <button class="m3-chip" type="button" data-filter="manis" aria-pressed="false">Pedas manis</button>
+        </div>
+
+        <div class="m3-layout">
+          <div class="m3-stage" id="m3-stage" tabindex="0" role="region" aria-roledescription="carousel" aria-labelledby="m3-title">
+            <div class="m3-track" id="m3-track">
+              <article class="m3-card" data-cat="gurih" data-name="Kue Telur Gabus" data-price="Rp15.000" data-weight="Netto 100 gr" data-desc="Adonan telur dan keju yang digoreng pelan sampai kering, renyah dan gurih. Cocok untuk camilan sore atau isi toples tamu." aria-roledescription="slide">
+                <img src="assets/telur-gabus-400.svg" srcset="assets/telur-gabus-400.svg 480w, assets/telur-gabus-720.svg 800w" sizes="(max-width: 640px) 62vw, 300px" width="480" height="480" alt="Label Kue Telur Gabus Gabus Renyah" loading="lazy" decoding="async" draggable="false">
+                <span class="m3-badge">100 gr</span>
+                <span class="m3-name">Kue Telur Gabus</span>
+              </article>
+              <article class="m3-card" data-cat="pedas" data-name="Basreng Pedas Daun Jeruk" data-price="Rp12.000" data-weight="100 gr" data-desc="Irisan bakso digoreng kering, ditaburi cabai dan daun jeruk goreng." aria-roledescription="slide">
+                <img src="assets/basreng-400.svg" srcset="assets/basreng-400.svg 480w, assets/basreng-720.svg 800w" sizes="(max-width: 640px) 62vw, 300px" width="480" height="480" alt="Label Basreng pedas daun jeruk" loading="lazy" decoding="async" draggable="false">
+                <span class="m3-badge">100 gr</span>
+                <span class="m3-name">Basreng Pedas Daun Jeruk</span>
+              </article>
+              <article class="m3-card" data-cat="pedas" data-name="Makaroni Pedas Gurih" data-price="Rp10.000" data-weight="100 gr" data-desc="Makaroni kriuk dengan bumbu pedas. Level pedas bisa dipilih dari 1 sampai 5." aria-roledescription="slide">
+                <img src="assets/makaroni-400.svg" srcset="assets/makaroni-400.svg 480w, assets/makaroni-720.svg 800w" sizes="(max-width: 640px) 62vw, 300px" width="480" height="480" alt="Label Makaroni Pedas Gurih" loading="lazy" decoding="async" draggable="false">
+                <span class="m3-badge">100 gr</span>
+                <span class="m3-name">Makaroni Pedas Gurih</span>
+              </article>
+              <article class="m3-card" data-cat="manis" data-name="Keripik Singkong Pedas Manis" data-price="Rp12.000" data-weight="Netto 150 gr" data-desc="Irisan singkong tipis digoreng renyah, lalu dibalut bumbu pedas manis. Rasanya pas untuk teman minum teh." aria-roledescription="slide">
+                <img src="assets/keripik-singkong-400.svg" srcset="assets/keripik-singkong-400.svg 480w, assets/keripik-singkong-720.svg 800w" sizes="(max-width: 640px) 62vw, 300px" width="480" height="480" alt="Label Keripik Singkong Pedas Manis" loading="lazy" decoding="async" draggable="false">
+                <span class="m3-badge">150 gr</span>
+                <span class="m3-name">Keripik Singkong Pedas Manis</span>
+              </article>
+              <article class="m3-card" data-cat="gurih" data-name="Kacang Bawang" data-price="Rp25.000" data-weight="Netto 200 gr" data-desc="Kacang tanah goreng dengan bawang putih, gurih dan renyah. Sering dipesan untuk Lebaran dan oleh-oleh." aria-roledescription="slide">
+                <img src="assets/kacang-bawang-400.svg" srcset="assets/kacang-bawang-400.svg 480w, assets/kacang-bawang-720.svg 800w" sizes="(max-width: 640px) 62vw, 300px" width="480" height="480" alt="Label Kacang Bawang" loading="lazy" decoding="async" draggable="false">
+                <span class="m3-badge">200 gr</span>
+                <span class="m3-name">Kacang Bawang</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="m3-side">
+            <div class="m3-nav">
+              <button class="m3-arrow" id="m3-prev" type="button" aria-label="Camilan sebelumnya" aria-controls="m3-stage">
+                <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="m3-dots" id="m3-dots" role="group" aria-label="Pilih camilan"></div>
+              <button class="m3-arrow" id="m3-next" type="button" aria-label="Camilan berikutnya" aria-controls="m3-stage">
+                <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="m3-detail" id="m3-detail" aria-live="polite" aria-atomic="true">
+              <p class="m3-detail-kicker"><span id="m3-count">1 / 5</span><span id="m3-weight">Netto 100 gr</span></p>
+              <h3 id="m3-name">Kue Telur Gabus</h3>
+              <p id="m3-desc">Adonan telur dan keju yang digoreng pelan sampai kering, renyah dan gurih. Cocok untuk camilan sore atau isi toples tamu.</p>
+              <p class="m3-price"><span id="m3-price">Rp15.000</span> <small>(contoh)</small></p>
+            </div>
+            <a class="btn btn-primary magnetic m3-order" id="m3-order" href="#pesan" data-demo-order><span class="magnetic-inner" id="m3-order-label">Pesan Kue Telur Gabus · Rp15.000</span></a>
+          </div>
+        </div>
+      </div>
+
       <div class="produk-grid">
         <article class="card card-feature spotlight tilt reveal" id="telur-gabus" data-tilt>
           <div class="card-media">
@@ -333,8 +400,8 @@
       </ul>
     </nav>
     <div class="footer-effects">
-      <p class="footer-label">10 efek interaktif di halaman ini</p>
-      <p>Magnetic button · Spotlight card · Tilt card · Scroll reveal · Sticky header · Hover effect · Dropdown menu · Custom cursor · Smooth scroll · Back to top</p>
+      <p class="footer-label">11 efek interaktif di halaman ini</p>
+      <p>Magnetic button · Spotlight card · Tilt card · Scroll reveal · Sticky header · Hover effect · Dropdown menu · Custom cursor · Smooth scroll · Back to top · Carousel kartu 3D</p>
     </div>
   </div>
   <div class="wrap footer-bottom">
